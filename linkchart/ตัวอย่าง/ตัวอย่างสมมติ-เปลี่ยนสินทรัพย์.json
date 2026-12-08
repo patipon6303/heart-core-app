@@ -1,0 +1,291 @@
+{
+  "title": "แผนผังความเชื่อมโยง · ตัวอย่างสมมติ",
+  "nodes": [
+    {
+      "id": "mw5wip5p78eew",
+      "name": "บัญชีต้นทางสมมติ",
+      "type": "account",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "เลขบัญชีและเจ้าของยังไม่ระบุ",
+      "bankCode": "KBANK",
+      "claimStatus": "pending",
+      "x": 0,
+      "y": 100
+    },
+    {
+      "id": "mw5wip5pfxdbq",
+      "name": "บัญชีรับเงินสมมติ",
+      "type": "account",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "รับ 120000 THB; จ่าย 100000 THB และค่าธรรมเนียม 200 THB; คงเหลือจากชุดนี้ 19800 THB",
+      "bankCode": "SCB",
+      "claimStatus": "pending",
+      "x": 230,
+      "y": 100
+    },
+    {
+      "id": "mw5wip5pnqpfg",
+      "name": "ซื้อ USDT สมมติ",
+      "type": "event",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "ธุรกรรม FX-01 · อัตราแลกเปลี่ยนสมมติ",
+      "claimStatus": "pending",
+      "x": 460,
+      "y": 100
+    },
+    {
+      "id": "mw5wip5pe2np1",
+      "name": "กระเป๋า USDT สมมติ 1",
+      "type": "cryptoWallet",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "เครือข่าย TRON; address DEMO-WALLET-01 ไม่ใช่ที่อยู่ใช้งานจริง; คงเหลือจากชุดนี้ 799 USDT",
+      "claimStatus": "pending",
+      "x": 690,
+      "y": 100
+    },
+    {
+      "id": "mw5wip5p8cx58",
+      "name": "กระเป๋า USDT สมมติ 2",
+      "type": "cryptoWallet",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "เครือข่าย TRON; address DEMO-WALLET-02 ไม่ใช่ที่อยู่ใช้งานจริง; คงเหลือจากชุดนี้ 500 USDT",
+      "claimStatus": "pending",
+      "x": 920,
+      "y": 100
+    },
+    {
+      "id": "mw5wip5p5jwob",
+      "name": "ขาย USDT สมมติ",
+      "type": "event",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "ธุรกรรม FX-02 · ผู้รับซื้อสมมติ",
+      "claimStatus": "pending",
+      "x": 1150,
+      "y": 100
+    },
+    {
+      "id": "mw5wip5p2tqf7",
+      "name": "เงินสดรับจากขาย USDT",
+      "type": "cash",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "รับสุทธิ 50900 THB; ซื้อทอง 40000 THB; เหลือ 10900 THB",
+      "claimStatus": "pending",
+      "x": 1380,
+      "y": 100
+    },
+    {
+      "id": "mw5wip5pefnpf",
+      "name": "ซื้อทองสมมติ",
+      "type": "event",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "ธุรกรรม GOLD-01 · ร้านค้าสมมติ",
+      "claimStatus": "pending",
+      "x": 1610,
+      "y": 100
+    },
+    {
+      "id": "mw5wip5pnc8lr",
+      "name": "ทองคำล็อตสมมติ G01",
+      "type": "property",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "ทอง 10 กรัม; ความบริสุทธิ์ตามเอกสารฝึก; รหัสล็อต G01",
+      "claimStatus": "pending",
+      "x": 0,
+      "y": 270
+    },
+    {
+      "id": "mw5wip5p7fapx",
+      "name": "ขายทองสมมติ",
+      "type": "event",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "ธุรกรรม GOLD-02 · ต้องเทียบล็อต G01 กับใบรับซื้อ",
+      "claimStatus": "pending",
+      "x": 230,
+      "y": 270
+    },
+    {
+      "id": "mw5wip5pa3dlj",
+      "name": "เงินสดรับจากขายทอง",
+      "type": "cash",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "รับ 42000 THB; จ่ายซื้อรถ 42000 THB; เหลือ 0 THB",
+      "claimStatus": "pending",
+      "x": 460,
+      "y": 270
+    },
+    {
+      "id": "mw5wip5p4ss59",
+      "name": "ซื้อรถจักรยานยนต์สมมติ",
+      "type": "event",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "ธุรกรรม VEH-01 · ผู้ขายสมมติ",
+      "claimStatus": "pending",
+      "x": 690,
+      "y": 270
+    },
+    {
+      "id": "mw5wip5psdepb",
+      "name": "รถจักรยานยนต์สมมติ V01",
+      "type": "vehicle",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "รหัสทรัพย์ V01; เลขตัวถังและทะเบียนยังไม่ระบุ; ต้องตรวจผู้ครอบครอง",
+      "claimStatus": "pending",
+      "x": 920,
+      "y": 270
+    },
+    {
+      "id": "mw5wip5p3zgwy",
+      "name": "ชุดเอกสารประกอบสมมติ",
+      "type": "document",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "สเตทเมนต์ ใบแลกสินทรัพย์ TX hash ใบซื้อขายทอง และใบซื้อขายรถ เป็นรายการอ้างอิงฝึก ไม่มีเอกสารจริงแนบ",
+      "claimStatus": "pending",
+      "x": 1150,
+      "y": 270
+    }
+  ],
+  "edges": [
+    {
+      "id": "mw5wip5p2uc78",
+      "from": "mw5wip5p78eew",
+      "to": "mw5wip5pfxdbq",
+      "label": "โอน 120,000 THB",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "TX-01 · จ่าย 120000 THB; ได้รับ 120000 THB; หลักฐานฝึก ST-01 แถว 1",
+      "date": "2026-11-01T09:00",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5p1nwgn",
+      "from": "mw5wip5pfxdbq",
+      "to": "mw5wip5pnqpfg",
+      "label": "จ่ายซื้อ 100,000 THB",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "FX-01 · สิ่งที่จ่าย 100000 THB; ค่าธรรมเนียมเพิ่มเติม 200 THB; ยอดหักรวม 100200 THB",
+      "date": "2026-11-01T09:10",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5ppoat5",
+      "from": "mw5wip5pnqpfg",
+      "to": "mw5wip5pe2np1",
+      "label": "ได้รับ 2,800 USDT",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "FX-01 · สิ่งที่ได้รับ 2800 USDT; เครือข่าย TRON; หลักฐานฝึก ORDER-01; ไม่ใช่อัตราตลาดจริง",
+      "date": "2026-11-01T09:10",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5p1xoce",
+      "from": "mw5wip5pe2np1",
+      "to": "mw5wip5p8cx58",
+      "label": "ส่งต่อ 2,000 USDT",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "CHAIN-01 · ผู้ส่งจ่าย 2000 USDT และค่าธรรมเนียม 1 USDT; ผู้รับได้ 2000 USDT; TX hash DEMO-HASH-01",
+      "date": "2026-11-01T09:20",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5pnqbxe",
+      "from": "mw5wip5p8cx58",
+      "to": "mw5wip5p5jwob",
+      "label": "ขาย 1,500 USDT",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "FX-02 · สิ่งที่จ่าย 1500 USDT; ได้รับก่อนหักค่าธรรมเนียม 51000 THB; ค่าธรรมเนียม 100 THB",
+      "date": "2026-11-01T10:00",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5pd42tm",
+      "from": "mw5wip5p5jwob",
+      "to": "mw5wip5p2tqf7",
+      "label": "รับเงินสดสุทธิ 50,900 THB",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "FX-02 · สิ่งที่ได้รับสุทธิ 50900 THB; หลักฐานฝึก CASH-01; ต้องตรวจการส่งมอบเงินจริง",
+      "date": "2026-11-01T10:05",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5pnjfj1",
+      "from": "mw5wip5p2tqf7",
+      "to": "mw5wip5pefnpf",
+      "label": "จ่ายซื้อทอง 40,000 THB",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "GOLD-01 · สิ่งที่จ่าย 40000 THB; ไม่มีค่าธรรมเนียมในข้อมูลฝึก",
+      "date": "2026-11-01T11:00",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5p93zq8",
+      "from": "mw5wip5pefnpf",
+      "to": "mw5wip5pnc8lr",
+      "label": "ได้รับทอง 10 กรัม",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "GOLD-01 · สิ่งที่ได้รับทองล็อต G01 จำนวน 10 กรัม; หลักฐานฝึก RECEIPT-G01",
+      "date": "2026-11-01T11:00",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5pgoxda",
+      "from": "mw5wip5pnc8lr",
+      "to": "mw5wip5p7fapx",
+      "label": "ขายทองล็อต G01 จำนวน 10 กรัม",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "GOLD-02 · สิ่งที่จ่ายทอง 10 กรัม; หลักฐานฝึก RECEIPT-G02; การเป็นล็อตเดียวกันยังรอตรวจสอบ",
+      "date": "2026-11-02T13:00",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5p8zwt4",
+      "from": "mw5wip5p7fapx",
+      "to": "mw5wip5pa3dlj",
+      "label": "ได้รับเงินสด 42,000 THB",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "GOLD-02 · สิ่งที่ได้รับ 42000 THB; ไม่มีค่าธรรมเนียมในข้อมูลฝึก",
+      "date": "2026-11-02T13:00",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5pc6bkx",
+      "from": "mw5wip5pa3dlj",
+      "to": "mw5wip5p4ss59",
+      "label": "จ่ายซื้อรถ 42,000 THB",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "VEH-01 · สิ่งที่จ่าย 42000 THB; หลักฐานฝึก CONTRACT-V01",
+      "date": "2026-11-02T15:00",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5pm4we1",
+      "from": "mw5wip5p4ss59",
+      "to": "mw5wip5psdepb",
+      "label": "ได้รับรถ 1 คัน",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "VEH-01 · สิ่งที่ได้รับรถรหัส V01 จำนวน 1 คัน; ต้องตรวจเลขตัวถังและผู้รับมอบ",
+      "date": "2026-11-02T15:00",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5pxomdv",
+      "from": "mw5wip5p3zgwy",
+      "to": "mw5wip5pnqpfg",
+      "label": "อ้างอิงเอกสารฝึก ORDER-01",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "เอกสารสมมติ; ยังไม่มีต้นฉบับให้ตรวจ",
+      "date": "2026-11-01T09:10",
+      "claimStatus": "pending"
+    },
+    {
+      "id": "mw5wip5pj1u78",
+      "from": "mw5wip5p3zgwy",
+      "to": "mw5wip5p7fapx",
+      "label": "อ้างอิงเอกสารฝึก RECEIPT-G02",
+      "source": "ตัวอย่างสมมติเปลี่ยนสินทรัพย์ · ใช้ฝึกเท่านั้น",
+      "notes": "เอกสารสมมติ; ยังไม่มีต้นฉบับให้ตรวจ",
+      "date": "2026-11-02T13:00",
+      "claimStatus": "pending"
+    }
+  ],
+  "format": "LinkMap",
+  "version": 16
+}

@@ -1,0 +1,14 @@
+# --- local-only helpers ---
+start.bat
+serve.js
+
+# --- internal documents (do not publish on the static site) ---
+README.md
+LEGAL-PACK-REVIEW-*.md
+MAXPOLICE-vs-HEARTCORE-COMPARE.md
+
+# --- backups / temp ---
+*.bak-*
+*.tmp
+Thumbs.db
+desktop.ini

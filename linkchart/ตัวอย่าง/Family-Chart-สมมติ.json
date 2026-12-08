@@ -1,0 +1,357 @@
+{
+  "title": "Family Chart — ครอบครัว รถ และโทรศัพท์ (สมมติ)",
+  "nodes": [
+    {
+      "id": "family-demo-father",
+      "type": "male",
+      "name": "พ่อสมมติ ก",
+      "x": 340,
+      "y": 0,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: รุ่นพ่อแม่ ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-FATHER"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-mother",
+      "type": "female",
+      "name": "แม่สมมติ ข",
+      "x": 750,
+      "y": 0,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: รุ่นพ่อแม่ ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-MOTHER"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-partner",
+      "type": "female",
+      "name": "คู่สมรสสมมติ จ",
+      "x": 150,
+      "y": 250,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: คู่สมรสของลูกคนโต ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-PARTNER"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-child1",
+      "type": "male",
+      "name": "ลูกคนโตสมมติ ค",
+      "x": 480,
+      "y": 250,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: ลูกของ ก และ ข ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-CHILD1"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-child2",
+      "type": "female",
+      "name": "ลูกคนเล็กสมมติ ง",
+      "x": 940,
+      "y": 250,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: ลูกของ ก และ ข ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-CHILD2"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-grandchild",
+      "type": "person",
+      "name": "หลานสมมติ ฉ",
+      "x": 315,
+      "y": 490,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: ลูกของ ค และ จ ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-GRANDCHILD"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-car1",
+      "type": "vehicle",
+      "name": "รถสมมติ 01",
+      "x": 0,
+      "y": 130,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: ยานพาหนะที่ ก เกี่ยวข้อง ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-CAR1"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-car2",
+      "type": "vehicle",
+      "name": "รถสมมติ 02",
+      "x": 1270,
+      "y": 50,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: ยานพาหนะที่ ง เกี่ยวข้อง ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-CAR2"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-phone1",
+      "type": "mobile",
+      "name": "โทรศัพท์สมมติ 01",
+      "x": 0,
+      "y": 0,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: โทรศัพท์ที่ ก ใช้ ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-PHONE1"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-phone2",
+      "type": "mobile",
+      "name": "โทรศัพท์สมมติ 02",
+      "x": 650,
+      "y": 490,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: โทรศัพท์ที่ ค ใช้ ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-PHONE2"
+        }
+      ],
+      "claimStatus": "pending",
+      "sourceRefs": [
+        {
+          "title": "บันทึกฝึกสมมติ",
+          "locator": "FAMILY-REF-01",
+          "notes": "แหล่งจำลองสำหรับฝึก ไม่ใช่พยานหลักฐานจริง"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-phone3",
+      "type": "mobile",
+      "name": "โทรศัพท์สมมติ 03",
+      "x": 1270,
+      "y": 250,
+      "source": "ข้อมูลสมมติสำหรับฝึก ไม่ใช่หลักฐานจริง",
+      "notes": "ข้อมูลทั้งหมดเป็นสมมติ: โทรศัพท์ที่ ง ใช้ ไม่มีชื่อ ทะเบียนรถ หรือหมายเลขโทรศัพท์จริง",
+      "attributes": [
+        {
+          "key": "รหัสฝึก",
+          "value": "FAMILY-TRAIN-PHONE3"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "family-demo-edge1",
+      "from": "family-demo-father",
+      "to": "family-demo-mother",
+      "label": "คู่สมรส (สมมติ)",
+      "color": "#64748b",
+      "arrowColor": "#64748b",
+      "arrowHeads": "none",
+      "labelOffsetY": -12,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge2",
+      "from": "family-demo-father",
+      "to": "family-demo-child1",
+      "label": "พ่อ → ลูก (สมมติ)",
+      "color": "#3268a8",
+      "arrowColor": "#3268a8",
+      "labelOffsetX": -60,
+      "labelOffsetY": -28,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง",
+      "claimStatus": "pending",
+      "sourceRefs": [
+        {
+          "title": "เอกสารครอบครัวจำลอง",
+          "locator": "FAMILY-REF-02",
+          "notes": "ข้อมูลตัวอย่างสมมติ รอตรวจสอบในโจทย์ฝึกเท่านั้น"
+        }
+      ]
+    },
+    {
+      "id": "family-demo-edge3",
+      "from": "family-demo-mother",
+      "to": "family-demo-child1",
+      "label": "แม่ → ลูก (สมมติ)",
+      "color": "#a3436d",
+      "arrowColor": "#a3436d",
+      "labelOffsetX": 30,
+      "labelOffsetY": -32,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge4",
+      "from": "family-demo-father",
+      "to": "family-demo-child2",
+      "label": "พ่อ → ลูก (สมมติ)",
+      "color": "#3268a8",
+      "arrowColor": "#3268a8",
+      "labelOffsetX": -48,
+      "labelOffsetY": 25,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge5",
+      "from": "family-demo-mother",
+      "to": "family-demo-child2",
+      "label": "แม่ → ลูก (สมมติ)",
+      "color": "#a3436d",
+      "arrowColor": "#a3436d",
+      "labelOffsetX": 42,
+      "labelOffsetY": 26,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge6",
+      "from": "family-demo-partner",
+      "to": "family-demo-child1",
+      "label": "คู่สมรส (สมมติ)",
+      "color": "#64748b",
+      "arrowColor": "#64748b",
+      "arrowHeads": "none",
+      "labelOffsetY": -12,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge7",
+      "from": "family-demo-partner",
+      "to": "family-demo-grandchild",
+      "label": "แม่ → ลูก (สมมติ)",
+      "color": "#a3436d",
+      "arrowColor": "#a3436d",
+      "labelOffsetX": -35,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge8",
+      "from": "family-demo-child1",
+      "to": "family-demo-grandchild",
+      "label": "พ่อ → ลูก (สมมติ)",
+      "color": "#3268a8",
+      "arrowColor": "#3268a8",
+      "labelOffsetX": -35,
+      "labelOffsetY": -18,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge9",
+      "from": "family-demo-father",
+      "to": "family-demo-car1",
+      "label": "เกี่ยวข้องกับรถ (สมมติ)",
+      "color": "#27805c",
+      "arrowColor": "#27805c",
+      "labelOffsetX": -30,
+      "labelOffsetY": 12,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge10",
+      "from": "family-demo-father",
+      "to": "family-demo-phone1",
+      "label": "ใช้โทรศัพท์ (สมมติ)",
+      "color": "#27805c",
+      "arrowColor": "#27805c",
+      "labelOffsetY": -12,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge11",
+      "from": "family-demo-child2",
+      "to": "family-demo-car2",
+      "label": "เกี่ยวข้องกับรถ (สมมติ)",
+      "color": "#27805c",
+      "arrowColor": "#27805c",
+      "labelOffsetX": 10,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge12",
+      "from": "family-demo-child1",
+      "to": "family-demo-phone2",
+      "label": "ใช้โทรศัพท์ (สมมติ)",
+      "color": "#27805c",
+      "arrowColor": "#27805c",
+      "labelOffsetX": 45,
+      "labelOffsetY": 12,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    },
+    {
+      "id": "family-demo-edge13",
+      "from": "family-demo-child2",
+      "to": "family-demo-phone3",
+      "label": "ใช้โทรศัพท์ (สมมติ)",
+      "color": "#27805c",
+      "arrowColor": "#27805c",
+      "labelOffsetY": -12,
+      "source": "ข้อมูลสมมติสำหรับฝึก",
+      "notes": "ความสัมพันธ์นี้เป็นสมมติ ไม่ใช่ข้อเท็จจริงหรือหลักฐานจริง"
+    }
+  ],
+  "decorations": [
+    {
+      "id": "family-demo-warning",
+      "kind": "text",
+      "x": 0,
+      "y": -125,
+      "w": 1440,
+      "h": 100,
+      "label": "ตัวอย่างสมมติทั้งหมดเพื่อฝึก • ไม่ใช่บุคคล ครอบครัว รถ โทรศัพท์ หรือพยานหลักฐานจริง\nเส้นคู่สมรสไม่มีหัวลูกศร • เส้นพ่อแม่ชี้ไปหาลูก • เส้นรถ/โทรศัพท์ชี้จากบุคคลไปยังสิ่งที่เกี่ยวข้อง\nสีฟ้า: พ่อ → ลูก • สีชมพู: แม่ → ลูก • สีเขียว: รถ/โทรศัพท์ • สีเทา: คู่สมรส",
+      "fontSize": 18,
+      "color": "#923428",
+      "bg": "#fff0da",
+      "bgEnabled": true
+    }
+  ],
+  "format": "LinkMap",
+  "version": 8
+}

@@ -1,0 +1,17 @@
+body.mx-free-active #mxRail,body.mx-free-active #mxBar,body.mx-free-active #modeBtn{display:none!important}
+#p17 .pad{max-width:1120px;margin:0 auto;padding:14px}
+#p17 .hero{padding-inline:clamp(16px,5vw,58px)}
+#p17 .hero h1{margin:4px 0}
+.mx-free-group,.mx-free-unavailable{padding:16px;margin:0 0 12px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+.mx-free-group h2{margin:0 0 10px;font-size:19px}
+.mx-free-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px}
+.mx-free-fields label{display:grid;gap:5px;align-content:start;font-size:15px;font-weight:650;min-width:0}
+.mx-free-wide{grid-column:1/-1}
+.mx-free-fields input,.mx-free-fields textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:9px 10px;box-sizing:border-box;width:100%;min-width:0;font-weight:400}
+.mx-free-fields textarea{resize:vertical;line-height:1.55}
+.mx-free-fields input:focus,.mx-free-fields textarea:focus{outline:2px solid var(--acc26,#446eeb);outline-offset:1px}
+.mx-free-actions{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}
+.mx-free-actions .xbtn{min-height:42px}
+.mx-free-preview{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);padding:12px;border-radius:8px}
+#mxFreeCard:disabled{cursor:default;opacity:.65}
+@media(max-width:1020px){.mx-free-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}

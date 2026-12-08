@@ -1,0 +1,8 @@
+/* ฟอนต์ฝังในโปรแกรม (Kanit / Sarabun · สัญญาอนุญาต SIL OFL ดู fonts/*-OFL.txt) แทนการโหลดจาก Google */
+@font-face{font-family:"Kanit";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/Kanit-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:800;font-display:swap;src:url("../fonts/Kanit-ExtraBold.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:600;font-display:swap;src:url("../fonts/Kanit-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:800;font-display:swap;src:url("../fonts/Kanit-ExtraBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/Sarabun-Medium.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/Sarabun-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/Sarabun-Bold.ttf") format("truetype")}
