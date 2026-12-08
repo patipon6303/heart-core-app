@@ -2968,7 +2968,8 @@ body.xm #p14 #pvsub{color:#a1a1aa}
   const storyOf = p => { const reviewed = selectedFactStory(); if (reviewed) return reviewed; const i = S.people.indexOf(p), g = groups().find(x => x.includes(i)); if (!g) return ''; const k = storyKey(g), cur = S.d[k]; const auto = S.d[k + '_auto']; return !cur || cur === auto || (!auto && /⟦/.test(cur)) ? buildStory(g) : fillMarks(cur); };
   /* ข้อความที่ผู้ใช้แก้เองแต่ยังมีช่อง ⟦…⟧ ค้าง: เติมจากข้อมูลล่าสุดเท่าที่มี */
   const fillMarks = t => { const D = S.d, W = S.when, M = { 'พนักงานสอบสวน': D.inv, 'วันที่': thaiDate(W.date), 'เวลา': hm(W.time), 'สถานที่': W.place, 'ข้อหา': D.charge, 'ชุด': D.patrol }; return toThai(String(t).replace(/⟦([^⟧]*)⟧/g, (m, k) => M[k] ? M[k] : m)); };
-  const cmdText = () => ((S.d.cmd || []).join(' , ') || (U.command || '')).trim();
+  /* เว้นวรรคก่อนเครื่องหมายวรรคตอน (เช่น "ผกก.สภ.บ้านโคก ,") ทำให้ช่องไฟในเอกสารยืด — ตัดช่องว่างนั้นตอนแสดงผล */
+  const cmdText = () => ((S.d.cmd || []).join(' , ') || (U.command || '')).replace(/\s+([,.;:!?])/g, '$1').trim();
   const polishStory = (t, g) => { let s = String(t || '');
     s = s.replace(/(ไว้เป็นของกลาง(?:ด้วย)?) เจ้าหน้าที่ตำรวจจึงได้แจ้งให้/g, '$1 และได้แจ้งให้');
     s = s.replace(/(ทราบ) เจ้าหน้าที่ตำรวจจึงได้แจ้งสิทธิ/g, '$1 พร้อมทั้งได้แจ้งสิทธิ');
@@ -4233,7 +4234,7 @@ body.xm #p14 #pvsub{color:#a1a1aa}
     ['signRank', 'ผู้ลงนามหนังสือส่ง: ยศ', 'เช่น พันตำรวจโท'], ['signName', 'ผู้ลงนามหนังสือส่ง: ชื่อ-สกุล', ''], ['signPos', 'ผู้ลงนามหนังสือส่ง: ตำแหน่ง', 'เช่น สารวัตรอำนวยการ ฯ ปฏิบัติราชการแทน']
   ];
   /* ตัวอย่างค่าจากแม่แบบเดิมของ สภ.เมืองมุกดาหาร — ลบก่อนนำไปขายให้สถานีอื่น */
-  const PRESET_MUK = { station: 'สภ.เมืองมุกดาหาร', stationFull: 'สถานีตำรวจภูธรเมืองมุกดาหาร', addr: 'ถ.พิทักษ์สันติราษฎร์ ต.มุกดาหาร อ.เมืองมุกดาหาร จ.มุกดาหาร', addrTail: 'ต.มุกดาหาร อ.เมืองมุกดาหาร จ.มุกดาหาร', unitLine: 'ภ.จว.มุกดาหาร ตำรวจภูธรภาค 4', command: 'พ.ต.อ.สมมติ ผู้กำกับ ผกก.สภ.เมืองมุกดาหาร , พ.ต.ท.สมมติ รองผู้กำกับ รอง ผกก.สส.สภ.เมืองมุกดาหาร โดย พ.ต.ท.สมมติ  สารวัตร สว.อก ปรก.สภ.เมืองมุกดาหาร', recPos: 'สารวัตรสืบสวน', recTel: '098-8860978', invTel: '04x-xxx-xxx', hospital: 'โรงพยาบาลมุกดาหาร', letterPrefix: 'ที่ ตช ๐๐๑๙.(มห)/๘๕/', letterAddr1: 'ตำบลมุกดาหาร  อำเภอเมืองมุกดาหาร', letterAddr2: 'จังหวัดมุกดาหาร  ๔๙๐๐๐', signRank: 'พันตำรวจโท', signName: 'สมมติ  สารวัตร', signPos: 'สารวัตรอำนวยการ ฯ ปฏิบัติราชการแทน', f2Rank: 'พ.ต.ท.', f2Name: 'สมมติ  สารวัตร', f2Pos: 'สว.อก. ฯ ปรก.สภ.เมืองมุกดาหาร', f2Unit: 'ภ.จว.มุกดาหาร' };  const UKEY = 'v26.unit';
+  const PRESET_MUK = { station: 'สภ.เมืองมุกดาหาร', stationFull: 'สถานีตำรวจภูธรเมืองมุกดาหาร', addr: 'ถ.พิทักษ์สันติราษฎร์ ต.มุกดาหาร อ.เมืองมุกดาหาร จ.มุกดาหาร', addrTail: 'ต.มุกดาหาร อ.เมืองมุกดาหาร จ.มุกดาหาร', unitLine: 'ภ.จว.มุกดาหาร ตำรวจภูธรภาค 4', command: 'พ.ต.อ.สมมติ ผู้กำกับ ผกก.สภ.เมืองมุกดาหาร, พ.ต.ท.สมมติ รองผู้กำกับ รอง ผกก.สส.สภ.เมืองมุกดาหาร โดย พ.ต.ท.สมมติ  สารวัตร สว.อก ปรก.สภ.เมืองมุกดาหาร', recPos: 'สารวัตรสืบสวน', recTel: '098-8860978', invTel: '04x-xxx-xxx', hospital: 'โรงพยาบาลมุกดาหาร', letterPrefix: 'ที่ ตช ๐๐๑๙.(มห)/๘๕/', letterAddr1: 'ตำบลมุกดาหาร  อำเภอเมืองมุกดาหาร', letterAddr2: 'จังหวัดมุกดาหาร  ๔๙๐๐๐', signRank: 'พันตำรวจโท', signName: 'สมมติ  สารวัตร', signPos: 'สารวัตรอำนวยการ ฯ ปฏิบัติราชการแทน', f2Rank: 'พ.ต.ท.', f2Name: 'สมมติ  สารวัตร', f2Pos: 'สว.อก. ฯ ปรก.สภ.เมืองมุกดาหาร', f2Unit: 'ภ.จว.มุกดาหาร' };  const UKEY = 'v26.unit';
   let U = {}; try { U = JSON.parse(get(UKEY) || '{}'); } catch (e) { }
   const saveU = () => { put(UKEY, JSON.stringify(U)); if (U.station) $('unit').textContent = U.station; };
   if (U.station) $('unit').textContent = U.station;
@@ -6938,7 +6939,7 @@ alert('กรอกให้แล้ว '+n+' ช่อง ('+(B?'แบบ ข
       notiName: fv(i, 'relName') || '', notiRel: fv(i, 'relRel') || '', notiTel: fv(i, 'relTel') || '', notiTime: fv(i, 'relTime') || ''
     }));
     const fields = {
-      w_off: offs.map(offLine).join('\n'), w_cmd: (D.cmd || []).join('\n'), w_date: W.date || '', w_arr: W.time || '', w_place: (W.place || (drug && H.useOnly && H.useOnly() ? String(U.stationFull || U.station || '') : '')) + (W.place && !/พิกัด/.test(W.place) && String(W.lat || '').trim() && String(W.lng || '').trim() ? ' (พิกัด ' + String(W.lat).trim().replace(/\d/g, d => '๐๑๒๓๔๕๖๗๘๙'[d]) + ', ' + String(W.lng).trim().replace(/\d/g, d => '๐๑๒๓๔๕๖๗๘๙'[d]) + ')' : ''),
+      w_off: offs.map(offLine).join('\n'), w_cmd: (D.cmd || []).map(x => String(x).replace(/\s+([,.;:!?])/g, '$1').trim()).filter(Boolean).join('\n'), w_date: W.date || '', w_arr: W.time || '', w_place: (W.place || (drug && H.useOnly && H.useOnly() ? String(U.stationFull || U.station || '') : '')) + (W.place && !/พิกัด/.test(W.place) && String(W.lat || '').trim() && String(W.lng || '').trim() ? ' (พิกัด ' + String(W.lat).trim().replace(/\d/g, d => '๐๑๒๓๔๕๖๗๘๙'[d]) + ', ' + String(W.lng).trim().replace(/\d/g, d => '๐๑๒๓๔๕๖๗๘๙'[d]) + ')' : ''),
       w_ev: evL.map(l => String(l).replace(/\s*จำนวน\s+(?=[\d๐-๙][\d๐-๙,.]*\s*[^\s|]+\s*\|)/, ' ')).join('\n'), w_srch: false, w_srchType: 'auto', w_test: '', w_hosp: U.hospital || '', w_kit: U.kit || '',
       /* ประโยคปิดท้าย (ควบคุมตัว/ส่งพนักงานสอบสวน) โปรแกรมชุดอนุมัติเติมให้เองตามถ้อยคำที่อนุมัติ — ตัดของเราออกไม่ให้ซ้ำ */
       w_circ: (D.factQA && D.factQA.narrative === 'yes' && S.people.length === 1 ? H.story() : H.story().replace(/\s*จากนั้นจึง(?:ได้จัดทำบันทึกการจับกุม|ควบคุมตัวผู้ถูกจับไว้)[\s\S]*$/, '').trim()), w_rec: W.rtime || '', w_cam: D.avrec === 'ไม่ได้' ? 'none' : 'cont',
